@@ -1,5 +1,6 @@
-# units-of-measure terms
+# units-of-measure getting started
 
+### Terms
 1) [_annotations_](https://docs.oracle.com/javase/tutorial/java/annotations/index.html) —
 A way of providing metadata within source code.
 
@@ -19,10 +20,28 @@ A Kotlin compiler plugin to support annotation processors.
 "a definite magnitude of a quantity, defined and adopted by convention or by law, that is used as a standard for measurement of the same kind of quantity. Any other quantity of that kind can be expressed as a multiple of the unit of measurement."
 
 7) [_basic dimensions_](https://en.wikipedia.org/wiki/Dimensional_analysis#Definition) —
-- length — L
-- mass — M
-- time — T
-- electric current — I
-- absolute temperature — Θ
-- amount of substance — N
-- luminous intensity — J
+length (L), mass (M), time (T), electric current (I), absolute temperature (Θ), amount of substance (N), luminous intensity (J)
+
+### Gradle Installation
+We need to use kapt because units-of-measure is an annotation processor:
+```groovy
+apply plugin: 'kotlin-kapt'
+```
+We need to tell Gradle where units-of-measure is published:
+```groovy
+repositories {
+    maven { url 'http://repo.kunalsheth.info' }
+}
+```
+We need to access units-of-measure's annotations from our source code. We also need to tell kapt to run the annotation processor:
+```groovy
+dependencies {
+    compileOnly group: 'info.kunalsheth', name: 'units-of-measure', version: '2.0.0'
+    kapt group: 'info.kunalsheth', name: 'units-of-measure', version: '2.0.0'
+}
+```
+We should tell the IDE about units-of-measure's generated source code:
+```groovy
+sourceSets.main.kotlin.srcDir "${buildDir.absolutePath}/generated/source/kaptKotlin/main"
+```
+
