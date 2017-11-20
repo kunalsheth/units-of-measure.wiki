@@ -1,4 +1,3 @@
-### Gradle Installation
 We need to use kapt because units-of-measure is an annotation processor:
 ```groovy
 apply plugin: 'kotlin-kapt'

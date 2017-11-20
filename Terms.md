@@ -1,4 +1,3 @@
-### Terms
 1) [_annotations_](https://docs.oracle.com/javase/tutorial/java/annotations/index.html) —
 A way of providing metadata within source code.
 
