@@ -17,4 +17,4 @@ A Kotlin compiler plugin to support annotation processors.
 "a definite magnitude of a quantity, defined and adopted by convention or by law, that is used as a standard for measurement of the same kind of quantity. Any other quantity of that kind can be expressed as a multiple of the unit of measurement."
 
 7) [_basic dimensions_](https://en.wikipedia.org/wiki/Dimensional_analysis#Definition) —
-length (L), mass (M), time (T), electric current (I), absolute temperature (Θ), amount of substance (N), luminous intensity (J)
+length (L), mass (M), time (T), electric current (I), thermodynamic temperature (Θ), amount of substance (N), luminous intensity (J)
