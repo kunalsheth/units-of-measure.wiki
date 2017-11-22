@@ -1,24 +1,23 @@
 `@Schema` takes four parameters. However, for basic usage, we are only interested in `generateCommonUnits` and `relationships`.
-
 - `generateCommonUnits` — By setting this flag to true, we can quickly acquire almost all the units and quantities contained within [Squants](http://www.squants.com). This saves us from having to manually type dozens of definitions, conversion factors, etc.
 - `relationships` — We must list the dimensional relationships we want to use with `@Relation` and `@Dimension`.
 
 `@Dimension` describes a dimension in terms of base dimensions. For example:
 + velocity is represented as `Dimension(L = 1, T = -1)`
     - generates `Quantity<...>` data class
-    - generates `L⋅T⁻¹` typealias
+    - generates typealias `L⋅T⁻¹` to `Quantity<...>`
 + acceleration is represented as  `Dimension(L = 1, T = -2)`
     - generates `Quantity<...>` data class
-    - generates `L⋅T⁻²` typealias
+    - generates typealias `L⋅T⁻²` to `Quantity<...>`
 + force is represented as  `Dimension(M = 1, L = 1, T = -2)`
     - generates `Quantity<...>` data class
-    - generates `L⋅M⋅T⁻²` typealias
+    - generates typealias `L⋅M⋅T⁻²` to `Quantity<...>`
 + electrical resistance is represented as  `Dimension(M = 1, L = 2, T = -3, I = -2)`
     - generates `Quantity<...>` data class
-    - generates `L²⋅M⋅T⁻³⋅I⁻²` typealias
+    - generates typealias `L²⋅M⋅T⁻³⋅I⁻²` to `Quantity<...>`
 + thermal conductivity is represented as  `Dimension(M = 1, L = 1, T = -3, Theta = -1)`
     - generates `Quantity<...>` data class
-    - generates `L⋅M⋅T⁻³⋅Θ⁻¹` typealias
+    - generates typealias `L⋅M⋅T⁻³⋅Θ⁻¹` to `Quantity<...>`
 
 Keep in mind that we cannot simply place `@Dimension(...)` all over our codebase. `Dimension` simply a parameter for other annotations. 
 
