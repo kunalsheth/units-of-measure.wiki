@@ -2,7 +2,7 @@
 - `generateCommonUnits` — By setting this flag to true, we can quickly acquire almost all the units and quantities contained within [Squants](http://www.squants.com). This saves us from having to manually type dozens of definitions, conversion factors, etc.
 - `relationships` — We must list the dimensional relationships we want to use with `@Relation` and `@Dimension`.
 
-`@Dimension` describes a dimension in terms of base dimensions. For example:
+<a name="dimen"/>`@Dimension` describes a dimension in terms of base dimensions. For example:
 + velocity is represented as `Dimension(L = 1, T = -1)`
     - generates `Quantity<...>` data class
     - generates typealias `L⋅T⁻¹` to `Quantity<...>`
@@ -21,7 +21,7 @@
 
 Keep in mind that we cannot simply place `@Dimension(...)` all over our codebase. `Dimension` simply a parameter for other annotations. 
 
-`@Relation` tells units-of-measure to generate methods representing analyses between two `Dimension`. For example, `Relation(Dimension(L = 1), Dimension(T = 1))` generates:
+<a name="rel"/>`@Relation` tells units-of-measure to generate methods representing analyses between two `Dimension`. For example, `Relation(Dimension(L = 1), Dimension(T = 1))` generates:
 + dimensions:
     - `L` (specified by user)
     - `T` (specified by user)

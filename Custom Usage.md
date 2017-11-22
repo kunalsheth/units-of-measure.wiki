@@ -2,7 +2,7 @@
 - `quantities` — Here we can name quantities.
 - `unitsOfMeasure` — Here we can define units of measure.
 
-`@Quantity` names a `Quantity<...>`. For example:
+<a name="quan"/>`@Quantity` names a `Quantity<...>`. For example:
 + `Quantity("velocity", Dimension(L = 1, T = -1))`
     - generates typealias `velocity` to `L⋅T⁻¹`
 + `Quantity("acceleration", Dimension(L = 1, T = -2))`
@@ -14,7 +14,7 @@
 + `Quantity("thermal conductivity", Dimension(M = 1, L = 1, T = -3, Theta = -1))`
     - generates typealias `thermal conductivity` to `L⋅M⋅T⁻³⋅Θ⁻¹`
 
-`@UnitOfMeasure` describes a unit of measure using a name, a conversion factor (to base SI), and a dimension. We can also flag to generate metric prefixes of a unit. For example:
+<a name="uom"/>`@UnitOfMeasure` describes a unit of measure using a name, a conversion factor (to base SI), and a dimension. We can also flag to generate metric prefixes of a unit. For example:
 
 + `UnitOfMeasure(name = "feet per second", factorToSI = 0.3048, dimension = Dimension(L = 1, T = -1))`
     - generates `feet per second` extension property on `Number`

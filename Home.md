@@ -5,7 +5,7 @@
 
 If you plan on using units-of-measure for a project, or run into some troubles, please contact me at [kunal@kunalsheth.info](mailto:kunal@kunalsheth.info?Subject=units-of-measure). Your feedback is greatly appreciated.
 
-#### References
+References:
 - https://docs.oracle.com/javase/tutorial/java/annotations/index.html
 - https://kotlinlang.org/docs/reference/kapt.html
 - https://en.wikipedia.org/wiki/Dimensional_analysis
