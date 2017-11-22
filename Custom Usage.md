@@ -1,4 +1,4 @@
-`@Schema` takes four parameters. `generateCommonUnits` and `relationships` were covered in [Basic Usage](./Basic%20Usage.md). Now we will look at `quantities` and `unitsOfMeasure`.
+`@Schema` takes four parameters. `generateCommonUnits` and `relationships` were covered in [Basic Usage](./Basic%20Usage). Now we will look at `quantities` and `unitsOfMeasure`.
 - `quantities` — Here we can name quantities.
 - `unitsOfMeasure` — Here we can define units of measure.
 
@@ -29,6 +29,8 @@
     - generates `Femtometres per hour squared` extension property on `Number`
     - generates `Femtometres per hour squared` extension property on `L⋅T⁻¹`
 
-For clarification: Custom * `factorToSI` = SI Base Units
+Custom * `factorToSI` = SI Base Unit(s). For example:
+- feet * 0.3048 = metres
+- atmospheres * 101325 = metres⁻¹ ⋅ kilograms ⋅ seconds⁻² (pascals)
 
-Like `@Relation` and `@Dimension`, `@Quantity` and `@UnitOfMeasure` must be passed into `@Schema`
+Like `@Relation` and `@Dimension`, `@Quantity` and `@UnitOfMeasure` must be passed into `@Schema`.

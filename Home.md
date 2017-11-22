@@ -5,9 +5,7 @@
 3) [Basic Usage](./Basic%20Usage)
 3) [Custom Usage](./Custom%20Usage)
 
-
-
-### References
+#### References
 - https://docs.oracle.com/javase/tutorial/java/annotations/index.html
 - https://kotlinlang.org/docs/reference/kapt.html
 - https://en.wikipedia.org/wiki/Dimensional_analysis
