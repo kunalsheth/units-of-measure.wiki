@@ -1,9 +1,9 @@
-## Welcome to the units-of-measure wiki!
-
 1) [Terms](./Terms)
 2) [Setup](./Setup)
 3) [Basic Usage](./Basic%20Usage)
-3) [Custom Usage](./Custom%20Usage)
+4) [Custom Usage](./Custom%20Usage)
+
+If you plan on using units-of-measure for a project, or run into some troubles, please contact me at [kunal@kunalsheth.info](mailto:kunal@kunalsheth.info?Subject=units-of-measure). Your feedback is greatly appreciated.
 
 #### References
 - https://docs.oracle.com/javase/tutorial/java/annotations/index.html
