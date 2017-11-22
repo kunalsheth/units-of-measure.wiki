@@ -9,3 +9,5 @@
 4) [Custom Usage](./Custom%20Usage)
     1) [`@Quantity`](./Custom%20Usage#quan)
     2) [`@UnitOfMeasure`](./Custom%20Usage#uom)
+    
+[License](./LICENSE)
