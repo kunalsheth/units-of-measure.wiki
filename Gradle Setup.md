@@ -11,8 +11,8 @@ repositories {
 We need to access units-of-measure's annotations from our source code. We also need to tell kapt to run the annotation processor:
 ```groovy
 dependencies {
-    compileOnly group: 'info.kunalsheth', name: 'units-of-measure', version: '2.0.0'
-    kapt group: 'info.kunalsheth', name: 'units-of-measure', version: '2.0.0'
+    compileOnly group: 'info.kunalsheth', name: 'units-of-measure', version: '2.6.0'
+    kapt group: 'info.kunalsheth', name: 'units-of-measure', version: '2.6.0'
 }
 ```
 We should tell the IDE about units-of-measure's generated source code:
