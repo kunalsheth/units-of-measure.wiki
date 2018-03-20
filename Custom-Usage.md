@@ -26,9 +26,9 @@
     - generates `metres per hour squared` extension property on `L⋅T⁻¹`
 
 #### `factorToSI`
-Custom Unit * `factorToSI` = SI Base Unit(s). For example:
-- 1 foot * `0.3048` = 1 metre
-- 1 atmosphere * `101325` = 1 metre⁻¹ ⋅ kilogram ⋅ second⁻²
+SI Base Unit(s) * `factorToSI` = Custom Unit. For example:
+- 1 metre * `0.3048` = 1 foot
+- 1 metre⁻¹⋅kilogram⋅second⁻² * `101325` = 1 atmosphere
 
 ### Prefixes
 Generic higher-order extension functions are provided to allow for unit prefixing. For example:
